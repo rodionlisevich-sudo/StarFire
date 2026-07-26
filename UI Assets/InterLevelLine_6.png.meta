@@ -1,0 +1,819 @@
+fileFormatVersion: 2
+guid: bb4cc498e4dcff34bbb7805dad99c017
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4311587301517317063
+    second: InterLevelLine_6_0
+  - first:
+      213: -3469148905048999029
+    second: InterLevelLine_6_1
+  - first:
+      213: 4940670522438682776
+    second: InterLevelLine_6_2
+  - first:
+      213: 4969835131122743721
+    second: InterLevelLine_6_3
+  - first:
+      213: 6226622944204897836
+    second: InterLevelLine_6_4
+  - first:
+      213: 267473143877933924
+    second: InterLevelLine_6_5
+  - first:
+      213: -7883305160516027457
+    second: InterLevelLine_6_6
+  - first:
+      213: -967615484564786550
+    second: InterLevelLine_6_7
+  - first:
+      213: 3506030895076576810
+    second: InterLevelLine_6_8
+  - first:
+      213: -1298529837763498553
+    second: InterLevelLine_6_9
+  - first:
+      213: 1296723507399082249
+    second: InterLevelLine_6_10
+  - first:
+      213: 7589771001656934359
+    second: InterLevelLine_6_11
+  - first:
+      213: -1486410309832172610
+    second: InterLevelLine_6_12
+  - first:
+      213: 783820956279379868
+    second: InterLevelLine_6_13
+  - first:
+      213: 2140100926134476354
+    second: InterLevelLine_6_14
+  - first:
+      213: -492463399868621205
+    second: InterLevelLine_6_15
+  - first:
+      213: -8889063701204328112
+    second: InterLevelLine_6_16
+  - first:
+      213: 8906496336179383548
+    second: InterLevelLine_6_17
+  - first:
+      213: 1066714082430858319
+    second: InterLevelLine_6_18
+  - first:
+      213: -2714786046423160115
+    second: InterLevelLine_6_19
+  - first:
+      213: -7995591052244631326
+    second: InterLevelLine_6_20
+  - first:
+      213: 9061750740953649118
+    second: InterLevelLine_6_21
+  - first:
+      213: -3429367452865378393
+    second: InterLevelLine_6_22
+  - first:
+      213: 676611898213288964
+    second: InterLevelLine_6_23
+  - first:
+      213: -1947562061240007444
+    second: InterLevelLine_6_24
+  - first:
+      213: 7137416546609461887
+    second: InterLevelLine_6_25
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: InterLevelLine_6_0
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 384
+        width: 30
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93ca9fa613a2a24c0800000000000000
+      internalID: -4311587301517317063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InterLevelLine_6_1
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 360
+        width: 38
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8b7e91837b1bdfc0800000000000000
+      internalID: -3469148905048999029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InterLevelLine_6_2
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 384
+        width: 30
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8988332d9a9c09440800000000000000
+      internalID: 4940670522438682776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InterLevelLine_6_3
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 360
+        width: 39
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a9f3de68b668f440800000000000000
+      internalID: 4969835131122743721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InterLevelLine_6_4
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 384
+        width: 30
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2e31a3e398696650800000000000000
+      internalID: 6226622944204897836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InterLevelLine_6_5
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 361
+        width: 39
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46b1dcf386146b300800000000000000
+      internalID: 267473143877933924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InterLevelLine_6_6
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 384
+        width: 30
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbb307b59bfd89290800000000000000
+      internalID: -7883305160516027457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InterLevelLine_6_7
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 360
+        width: 40
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a82395be7d65292f0800000000000000
+      internalID: -967615484564786550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InterLevelLine_6_8
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 384
+        width: 30
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2e8598f58ce7a030800000000000000
+      internalID: 3506030895076576810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InterLevelLine_6_9
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 360
+        width: 40
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cd6cd11ef1bafde0800000000000000
+      internalID: -1298529837763498553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InterLevelLine_6_10
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 384
+        width: 30
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 901cb6ed823eef110800000000000000
+      internalID: 1296723507399082249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InterLevelLine_6_11
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 360
+        width: 39
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7df72508388445960800000000000000
+      internalID: 7589771001656934359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InterLevelLine_6_12
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 384
+        width: 30
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebb99f3d2b53f5be0800000000000000
+      internalID: -1486410309832172610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InterLevelLine_6_13
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 360
+        width: 39
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c971a82c101b0ea00800000000000000
+      internalID: 783820956279379868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InterLevelLine_6_14
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 384
+        width: 30
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24edabd147a23bd10800000000000000
+      internalID: 2140100926134476354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InterLevelLine_6_15
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 361
+        width: 38
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6e13f1a52b6a29f0800000000000000
+      internalID: -492463399868621205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InterLevelLine_6_16
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 384
+        width: 31
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 051a5e7f8a3b3a480800000000000000
+      internalID: -8889063701204328112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InterLevelLine_6_17
+      rect:
+        serializedVersion: 2
+        x: 718
+        y: 361
+        width: 39
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfc4a47aa3b3a9b70800000000000000
+      internalID: 8906496336179383548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InterLevelLine_6_18
+      rect:
+        serializedVersion: 2
+        x: 771
+        y: 384
+        width: 31
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f44b2386ecabdce00800000000000000
+      internalID: 1066714082430858319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InterLevelLine_6_19
+      rect:
+        serializedVersion: 2
+        x: 795
+        y: 360
+        width: 38
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcaa2cd6974235ad0800000000000000
+      internalID: -2714786046423160115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InterLevelLine_6_20
+      rect:
+        serializedVersion: 2
+        x: 847
+        y: 383
+        width: 31
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e0caa9ec44f90190800000000000000
+      internalID: -7995591052244631326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InterLevelLine_6_21
+      rect:
+        serializedVersion: 2
+        x: 871
+        y: 360
+        width: 39
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edfcca5a94ec1cd70800000000000000
+      internalID: 9061750740953649118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InterLevelLine_6_22
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 384
+        width: 30
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a74caf98707860d0800000000000000
+      internalID: -3429367452865378393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InterLevelLine_6_23
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 359
+        width: 40
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40c4ec3cfeec36900800000000000000
+      internalID: 676611898213288964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InterLevelLine_6_24
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 384
+        width: 30
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce403c9bf9ed8f4e0800000000000000
+      internalID: -1947562061240007444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InterLevelLine_6_25
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 359
+        width: 40
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7af6a298823d0360800000000000000
+      internalID: 7137416546609461887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      InterLevelLine_6_0: -4311587301517317063
+      InterLevelLine_6_1: -3469148905048999029
+      InterLevelLine_6_10: 1296723507399082249
+      InterLevelLine_6_11: 7589771001656934359
+      InterLevelLine_6_12: -1486410309832172610
+      InterLevelLine_6_13: 783820956279379868
+      InterLevelLine_6_14: 2140100926134476354
+      InterLevelLine_6_15: -492463399868621205
+      InterLevelLine_6_16: -8889063701204328112
+      InterLevelLine_6_17: 8906496336179383548
+      InterLevelLine_6_18: 1066714082430858319
+      InterLevelLine_6_19: -2714786046423160115
+      InterLevelLine_6_2: 4940670522438682776
+      InterLevelLine_6_20: -7995591052244631326
+      InterLevelLine_6_21: 9061750740953649118
+      InterLevelLine_6_22: -3429367452865378393
+      InterLevelLine_6_23: 676611898213288964
+      InterLevelLine_6_24: -1947562061240007444
+      InterLevelLine_6_25: 7137416546609461887
+      InterLevelLine_6_3: 4969835131122743721
+      InterLevelLine_6_4: 6226622944204897836
+      InterLevelLine_6_5: 267473143877933924
+      InterLevelLine_6_6: -7883305160516027457
+      InterLevelLine_6_7: -967615484564786550
+      InterLevelLine_6_8: 3506030895076576810
+      InterLevelLine_6_9: -1298529837763498553
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
