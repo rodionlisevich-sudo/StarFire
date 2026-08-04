@@ -6,11 +6,44 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
+    path: Assets/Scenes/Menu_Recovery.unity
+    guid: 47e418ae10152bc4ebea6d2070d41c32
+  - enabled: 1
+    path: Assets/Scenes/Upgrades.unity
+    guid: 85d1a445125657044afd77cee851de51
+  - enabled: 1
     path: Assets/Scenes/SampleScene.unity
     guid: 8c9cfa26abfee488c85f1582747f6a02
   - enabled: 1
-    path: Assets/Scenes/Menu.unity
-    guid: e266694f67c9b3646b8721de7e6fb429
+    path: Assets/Scenes/Score.unity
+    guid: 2eea5dc6da5a26440b48d760417f9852
+  - enabled: 1
+    path: Assets/Scenes/Level_2.unity
+    guid: 7985e68f34a92af41ac062418b73d540
+  - enabled: 1
+    path: Assets/Scenes/Level_3.unity
+    guid: ae6fa16a02c9d0d4f92e947aee794070
+  - enabled: 1
+    path: Assets/Scenes/Level_4.unity
+    guid: 875e4c99f8976504f8344027d50f89df
+  - enabled: 1
+    path: Assets/Scenes/Level_5.unity
+    guid: 9a931398c20b2944a86e9a86735b92b8
+  - enabled: 1
+    path: Assets/Scenes/Level_6.unity
+    guid: 5a1aa36d7fa978847a4d2e84a764a8b8
+  - enabled: 1
+    path: Assets/Scenes/Level_7.unity
+    guid: 5eff4b0c5f2e0944ba0ae3621b534bb2
+  - enabled: 1
+    path: Assets/Scenes/Level_8.unity
+    guid: 6db1065c20881ae4f990d3725ed00d74
+  - enabled: 1
+    path: Assets/Scenes/Level_9.unity
+    guid: cbc61d9fb81c67d43a4503ba28b762ce
+  - enabled: 1
+    path: Assets/Scenes/Level_10.unity
+    guid: a520c122457b50d4fa1540b410900bb8
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0
